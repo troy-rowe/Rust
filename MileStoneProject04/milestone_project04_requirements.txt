@@ -1,0 +1,182 @@
+==================================================
+MILESTONE PROJECT 04 - RUST LEARNING MENU
+==================================================
+
+Objective:
+Create an interactive terminal application that demonstrates your understanding of:
+
+- Lesson 5 (Conditionals)
+- Lesson 6 (Loops)
+
+You may also use concepts from Lessons 1-4 where necessary.
+
+The primary focus of this project is decision-making and repetition.
+
+--------------------------------------------------
+PROJECT SCENARIO
+--------------------------------------------------
+
+Create a Rust Learning Menu application.
+
+The program should repeatedly display a menu and allow the user to select an option.
+
+The menu must continue displaying until the user chooses to exit the program.
+
+--------------------------------------------------
+REQUIREMENTS
+--------------------------------------------------
+
+1. PROGRAM TITLE
+
+Display a title banner.
+
+Example:
+
+========================
+RUST LEARNING MENU
+========================
+
+You may customize the design.
+
+--------------------------------------------------
+
+2. MENU SYSTEM
+
+Display a menu similar to:
+
+1. Show Rust Message
+2. Show Lesson Progress
+3. Show Motivation
+4. Exit
+
+The exact menu options are up to you.
+
+The menu must contain at least FOUR options.
+
+One option must be Exit.
+
+--------------------------------------------------
+
+3. USER INPUT
+
+Prompt the user to enter a menu choice.
+
+Store the user's selection in a variable.
+
+--------------------------------------------------
+
+4. CONDITIONALS
+
+Use:
+
+- if
+- else if
+- else
+
+to determine which menu option was selected.
+
+The program should display different output based on the user's choice.
+
+--------------------------------------------------
+
+5. LOOPS
+
+Use a loop so the menu continues to appear after a selection is completed.
+
+The user should be able to perform multiple actions without restarting the program.
+
+--------------------------------------------------
+
+6. EXIT OPTION
+
+When the user chooses the Exit option:
+
+- Display a goodbye message
+- Use break;
+- End the program
+
+--------------------------------------------------
+
+7. FUNCTIONS
+
+Create at least THREE functions besides main().
+
+Examples:
+
+display_title()
+
+display_menu()
+
+show_message()
+
+Use your own function names if desired.
+
+--------------------------------------------------
+
+8. INFORMATION DISPLAY
+
+Create at least THREE unique outputs.
+
+Examples:
+
+Option 1:
+Display your favorite programming language.
+
+Option 2:
+Display your current Rust lesson.
+
+Option 3:
+Display a motivational message.
+
+You may choose different outputs.
+
+--------------------------------------------------
+
+PROJECT RULES
+
+✅ Must use fn main()
+
+✅ Must use user input
+
+✅ Must use at least 3 additional functions
+
+✅ Must use a loop
+
+✅ Must use break
+
+✅ Must use if / else if / else
+
+✅ Must continue running until Exit is selected
+
+✅ Must compile without warnings
+
+✅ Must be organized and readable
+
+✅ Must only use concepts from Lessons 1-6
+
+--------------------------------------------------
+
+SUCCESS CRITERIA
+
+When cargo run is executed:
+
+1. The program displays a title.
+2. The menu is displayed.
+3. The user enters a menu choice.
+4. Different outputs occur based on the choice.
+5. The menu reappears after each selection.
+6. The program only ends when Exit is chosen.
+
+--------------------------------------------------
+
+BONUS CHALLENGE (OPTIONAL)
+
+Add an invalid-option message.
+
+Example:
+
+Please enter a valid menu option.
+
+Use an else statement to handle invalid choices.
+
+This is optional, but it is excellent practice for conditionals.
