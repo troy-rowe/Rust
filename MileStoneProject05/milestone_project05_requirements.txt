@@ -1,0 +1,247 @@
+==================================================
+MILESTONE PROJECT 05 - RUST STUDENT DASHBOARD
+==================================================
+
+Objective:
+Create an interactive terminal application that combines EVERYTHING learned in Lessons 1-6.
+
+This project should demonstrate your ability to use:
+
+- Functions
+- Variables
+- Mutability
+- Data Types
+- User Input
+- Conditionals
+- Loops
+
+--------------------------------------------------
+PROJECT SCENARIO
+--------------------------------------------------
+
+Create a Rust Student Dashboard.
+
+The dashboard should repeatedly display a menu and allow the user to explore information about a fictional or real student.
+
+The program should continue running until the user chooses to exit.
+
+--------------------------------------------------
+REQUIREMENTS
+--------------------------------------------------
+
+1. PROGRAM TITLE
+
+Display a title banner.
+
+Example:
+
+================================
+RUST STUDENT DASHBOARD
+================================
+
+You may customize the appearance.
+
+--------------------------------------------------
+
+2. MENU SYSTEM
+
+Create a menu containing at least FIVE options.
+
+Example:
+
+1. View Personal Information
+2. View Learning Progress
+3. View Data Type Examples
+4. Mutable Variable Demo
+5. Exit
+
+Use your own menu options if desired.
+
+One option must be Exit.
+
+--------------------------------------------------
+
+3. USER INPUT
+
+Prompt the user to select a menu option.
+
+Store the user's selection in a variable.
+
+--------------------------------------------------
+
+4. LOOPS
+
+The program must remain running until the user selects Exit.
+
+Requirements:
+
+- Use either loop or while
+- Use break to exit
+- Allow the user to perform multiple actions
+
+--------------------------------------------------
+
+5. CONDITIONALS
+
+Use:
+
+- if
+- else if
+- else
+
+to process menu selections.
+
+Each menu option should perform a different task.
+
+--------------------------------------------------
+
+6. PERSONAL INFORMATION SECTION
+
+Create a function that displays information such as:
+
+- Name
+- Age
+- Major
+- Favorite Programming Language
+
+The information may be hard-coded.
+
+--------------------------------------------------
+
+7. LEARNING PROGRESS SECTION
+
+Create a function that displays information such as:
+
+- Current Rust Lesson
+- Hours Studied
+- Current Learning Goal
+
+The information may be hard-coded.
+
+--------------------------------------------------
+
+8. DATA TYPE DEMONSTRATION
+
+Create a function that demonstrates:
+
+- i32
+- f64
+- bool
+- char
+- &str
+
+Display all values.
+
+At least three variables must use explicit type annotations.
+
+--------------------------------------------------
+
+9. MUTABLE VARIABLE DEMONSTRATION
+
+Create at least two mutable variables.
+
+Requirements:
+
+- Assign an initial value.
+- Display the initial value.
+- Change the value.
+- Display the new value.
+
+The variables must keep the same type when reassigned.
+
+--------------------------------------------------
+
+10. FUNCTIONS
+
+Your program must contain at least SIX functions besides main().
+
+Suggested examples:
+
+title()
+menu()
+personal_information()
+learning_progress()
+data_type_demo()
+mutable_variable_demo()
+
+Use your own names if desired.
+
+--------------------------------------------------
+
+11. CODE ORGANIZATION
+
+Each function should perform one clear responsibility.
+
+The main function should remain clean and readable.
+
+--------------------------------------------------
+
+PROJECT RULES
+
+✅ Must use fn main()
+
+✅ Must use user input
+
+✅ Must use loops
+
+✅ Must use break
+
+✅ Must use conditionals
+
+✅ Must use functions
+
+✅ Must use mutable variables
+
+✅ Must use multiple data types
+
+✅ Must use explicit type annotations
+
+✅ Must compile without warnings
+
+✅ Must be organized and readable
+
+✅ Must only use concepts from Lessons 1-6
+
+--------------------------------------------------
+
+SUCCESS CRITERIA
+
+When cargo run is executed:
+
+1. The title is displayed.
+2. The menu appears.
+3. The user selects an option.
+4. Different functions are called.
+5. Information is displayed.
+6. The menu continues to appear.
+7. The user can continue interacting.
+8. The program exits only when Exit is selected.
+
+--------------------------------------------------
+
+BONUS CHALLENGE (OPTIONAL)
+
+Implement an invalid menu choice message.
+
+Example:
+
+Invalid selection. Please choose a valid menu option.
+
+The menu should continue running after the invalid choice.
+
+--------------------------------------------------
+
+DESIGN GOAL
+
+This project should feel like a culmination of Lessons 1-6.
+
+When finished, you should be able to point to the code and identify:
+
+Lesson 1: Functions and structure
+Lesson 2: Variables and mutability
+Lesson 3: Data types
+Lesson 4: User input
+Lesson 5: Conditionals
+Lesson 6: Loops
+
+Every lesson should appear somewhere in the project.
