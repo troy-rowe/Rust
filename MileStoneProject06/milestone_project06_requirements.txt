@@ -1,0 +1,365 @@
+==================================================
+MILESTONE PROJECT 06 - RUST STUDENT GRADE ANALYZER
+==================================================
+
+LESSONS COVERED: 7-9
+
+DIFFICULTY: MODERATE
+
+==================================================
+PROJECT OBJECTIVE
+==================================================
+
+Create an interactive terminal application that
+collects student test scores, performs calculations,
+and displays an academic performance report.
+
+This project focuses specifically on:
+
+Lesson 7 - Parsing and Type Conversion
+Lesson 8 - Function Parameters
+Lesson 9 - Function Return Values
+
+==================================================
+PROJECT SCENARIO
+==================================================
+
+You have been asked to develop a simple student
+grade analyzer.
+
+The program will collect information about a
+student and three test scores.
+
+It will then process those scores using separate
+functions and display the results.
+
+The program should separate:
+
+1. Collecting information
+2. Processing information
+3. Displaying results
+
+The calculation functions should not be responsible
+for printing their results.
+
+==================================================
+REQUIREMENTS
+==================================================
+
+--------------------------------------------------
+1. PROGRAM TITLE
+--------------------------------------------------
+
+Create a title banner that displays when the
+program starts.
+
+Example:
+
+================================
+RUST STUDENT GRADE ANALYZER
+================================
+
+You may customize the appearance.
+
+--------------------------------------------------
+2. STUDENT INFORMATION
+--------------------------------------------------
+
+Ask the user to enter:
+
+- Student Name
+- Test Score 1
+- Test Score 2
+- Test Score 3
+
+Store the information in variables.
+
+All test scores must be entered through user input.
+
+--------------------------------------------------
+3. TYPE CONVERSION
+--------------------------------------------------
+
+Convert all three test scores from String values
+into numeric values.
+
+Requirements:
+
+- Use trim()
+- Use parse()
+- Use unwrap()
+- Use appropriate numeric types
+
+Assume the user enters valid numbers.
+
+All three test scores should be stored as numeric
+values before performing calculations.
+
+--------------------------------------------------
+4. TOTAL SCORE CALCULATION
+--------------------------------------------------
+
+Create a function that calculates the combined
+total of all three test scores.
+
+Requirements:
+
+- Accept three numeric parameters.
+- Add the three scores together.
+- Return the calculated total.
+- Do not print inside the calculation function.
+
+The returned value must be stored and displayed
+elsewhere in the program.
+
+--------------------------------------------------
+5. AVERAGE SCORE CALCULATION
+--------------------------------------------------
+
+Create a separate function that calculates the
+average of the three test scores.
+
+Requirements:
+
+- Accept the necessary numeric parameters.
+- Calculate the average.
+- Return the average as a floating-point value.
+- Do not print inside the calculation function.
+
+You must decide which parameters and return
+types are appropriate.
+
+--------------------------------------------------
+6. PASSING STATUS
+--------------------------------------------------
+
+Create a function that determines whether the
+student passed.
+
+Requirements:
+
+- Accept the student's average score.
+- Return a boolean value.
+- Return true if the average is 70 or greater.
+- Return false otherwise.
+
+The function must not print anything.
+
+Use the returned boolean elsewhere to display:
+
+PASSING
+
+or
+
+FAILING
+
+--------------------------------------------------
+7. HIGHEST TEST SCORE
+--------------------------------------------------
+
+Create a function that determines the highest
+of the three test scores.
+
+Requirements:
+
+- Accept three numeric parameters.
+- Compare the three values.
+- Return the highest score.
+- Do not print inside the function.
+
+You must determine the appropriate conditional
+logic yourself.
+
+--------------------------------------------------
+8. FINAL STUDENT REPORT
+--------------------------------------------------
+
+After collecting and processing all information,
+display a formatted report.
+
+The report must contain:
+
+- Student Name
+- Test Score 1
+- Test Score 2
+- Test Score 3
+- Combined Total
+- Average Score
+- Highest Test Score
+- Passing Status
+
+Example layout:
+
+================================
+STUDENT PERFORMANCE REPORT
+================================
+
+Student: Troy
+
+Test Score 1: 85
+Test Score 2: 90
+Test Score 3: 95
+
+Combined Total: 270
+Average Score: 90
+Highest Score: 95
+
+Status: PASSING
+
+================================
+
+The layout is entirely up to you.
+
+--------------------------------------------------
+9. FUNCTION ORGANIZATION
+--------------------------------------------------
+
+Organize the program into functions.
+
+Requirements:
+
+- At least FIVE functions besides main().
+- Use parameters to pass information.
+- Use return values to retrieve calculated results.
+- Keep calculation logic separate from output.
+- Keep main() readable and organized.
+
+You may create additional functions if needed.
+
+You are responsible for deciding how the
+functions should communicate with one another.
+
+--------------------------------------------------
+10. RETURN VALUE DEMONSTRATION
+--------------------------------------------------
+
+Your program must demonstrate both:
+
+- Explicit return statements
+- Implicit return expressions
+
+At least ONE function must use an explicit return.
+
+At least ONE function must use an implicit return.
+
+All return types must be declared correctly.
+
+==================================================
+PROJECT RULES
+==================================================
+
+REQUIRED:
+
+- Use fn main()
+- Use user input
+- Use String::new()
+- Use trim(), parse(), and unwrap()
+- Use explicit type annotations
+- Use function parameters
+- Use function return values
+- Use multiple functions
+- Use conditionals where appropriate
+- Use both explicit and implicit returns
+- Compile without warnings
+- Keep code organized and readable
+
+NOT ALLOWED:
+
+- Structs
+- Vectors
+- Arrays
+- HashMaps
+- Global variables
+- External crates
+- Concepts from future lessons
+
+Do not use advanced Rust features to bypass
+the requirements.
+
+==================================================
+BONUS CHALLENGE (OPTIONAL)
+==================================================
+
+LOWEST TEST SCORE
+
+Create an additional function that determines
+the lowest of the three test scores.
+
+Requirements:
+
+- Accept three numeric parameters.
+- Return the lowest score.
+- Display the result in the final report.
+- Do not print inside the calculation function.
+
+This bonus is optional and will not affect
+your grade if omitted.
+
+==================================================
+SUCCESS CRITERIA
+==================================================
+
+The project is successful when:
+
+1. The program starts correctly.
+
+2. The user can enter their name and three scores.
+
+3. The scores are converted into numeric values.
+
+4. The total score is calculated correctly.
+
+5. The average score is calculated correctly.
+
+6. The highest score is identified correctly.
+
+7. The passing status is determined correctly.
+
+8. Calculations are performed in functions that
+   return values.
+
+9. Returned values are used elsewhere in the
+   program.
+
+10. The final report displays all required
+    information.
+
+11. The program compiles without warnings.
+
+12. The code is organized into clear,
+    understandable functions.
+
+==================================================
+DESIGN GOAL
+==================================================
+
+This project should demonstrate a complete
+data-processing workflow:
+
+USER INPUT
+    |
+    v
+TYPE CONVERSION
+    |
+    v
+FUNCTION PARAMETERS
+    |
+    v
+CALCULATIONS
+    |
+    v
+RETURN VALUES
+    |
+    v
+FINAL REPORT
+
+The primary challenge is deciding how information
+should move through the program.
+
+Your functions should communicate through
+parameters and return values rather than relying
+on global variables.
+
+==================================================
+END OF MILESTONE PROJECT 06
+==================================================
