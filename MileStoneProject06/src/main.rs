@@ -17,11 +17,9 @@ fn main() {
 
     let passing_status: bool = passing(average_score);
     if passing_status == true {
-        let pass_status: &str = "PASSING";
-        println!("{} is {}", student_name, pass_status);
+        println!("{} is PASSING", student_name);
     } else {
-        let pass_status: &str = "FAILING";
-        println!("{} is {}", student_name, pass_status)
+        println!("{} is FAILING", student_name)
     }
 }
 
