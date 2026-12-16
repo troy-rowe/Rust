@@ -13,7 +13,16 @@ fn main() {
 
     let average_score: f64 = average_score_calculation(first_test_score, second_test_score, third_test_score);
 
-    println!("{}'s average score is: {:.2}", student_name, average_score)
+    println!("{}'s average score is: {:.2}", student_name, average_score);
+
+    let passing_status: bool = passing(average_score);
+    if passing_status == true {
+        let pass_status: &str = "PASSING";
+        println!("{} is {}", student_name, pass_status);
+    } else {
+        let pass_status: &str = "FAILING";
+        println!("{} is {}", student_name, pass_status)
+    }
 }
 
 fn title() {
@@ -64,4 +73,12 @@ fn average_score_calculation(test_score1: i32, test_score2: i32, test_score3: i3
     let average_score: f64 = total / 3.0;
 
     average_score
+}
+
+fn passing(avg_score: f64) -> bool {
+    if avg_score >= 70.0 {
+        true
+    } else {
+        false
+    }
 }
