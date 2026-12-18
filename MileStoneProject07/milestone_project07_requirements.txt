@@ -1,0 +1,238 @@
+============================================================
+RUST MILESTONE PROJECT 7
+PERSONAL BUDGET ANALYZER
+============================================================
+
+DIFFICULTY: Intermediate Beginner
+FOCUS: Cumulative Application of Lessons 1-9
+PROJECT TYPE: Command-Line Application
+EXTERNAL CRATES: Not Required
+
+============================================================
+PROJECT SCENARIO
+============================================================
+
+You have been asked to develop a command-line budgeting
+application using Rust.
+
+The program will collect a user's monthly income and expenses,
+analyze their financial situation, and generate a formatted
+financial report.
+
+You are responsible for designing the program's organization
+while satisfying the requirements below.
+
+============================================================
+PART 1: USER INFORMATION
+============================================================
+
+Your program must collect the following information:
+
+1. User's name
+2. Monthly income
+3. Monthly housing expenses
+4. Monthly transportation expenses
+5. Monthly food expenses
+6. Monthly miscellaneous expenses
+
+REQUIREMENTS:
+
+- Use standard input.
+- Convert numeric input into appropriate numeric types.
+- Store the information in variables.
+- Use meaningful variable names.
+
+============================================================
+PART 2: EXPENSE CALCULATIONS
+============================================================
+
+Create functions that perform the following calculations.
+
+A. TOTAL MONTHLY EXPENSES
+
+Calculate the sum of all four expense categories.
+
+B. REMAINING MONTHLY INCOME
+
+Calculate the amount remaining after expenses.
+
+FORMULA:
+Remaining Income = Monthly Income - Total Expenses
+
+C. PERCENTAGE OF INCOME SPENT
+
+Calculate the percentage of monthly income spent on expenses.
+
+FORMULA:
+Percentage Spent = (Total Expenses / Monthly Income) * 100
+
+REQUIREMENTS:
+- The percentage must support decimal values.
+- Your program must handle a monthly income of zero
+  without dividing by zero.
+
+============================================================
+PART 3: FINANCIAL STATUS
+============================================================
+
+Create a function that evaluates the user's financial situation.
+
+Use the following conditions:
+
+1. Expenses exceed income: OVER BUDGET
+2. Expenses equal income: BREAK EVEN
+3. Expenses are less than income: UNDER BUDGET
+
+REQUIREMENTS:
+- The function must return information that another part
+  of the program uses to display the financial status.
+- You decide which return type is most appropriate.
+
+============================================================
+PART 4: HIGHEST EXPENSE CATEGORY
+============================================================
+
+Determine which expense category has the highest monthly cost.
+
+EXAMPLE:
+Housing:        $1200.00
+Transportation: $350.00
+Food:           $450.00
+Miscellaneous:  $200.00
+
+EXPECTED RESULT:
+Highest Expense Category: Housing
+Amount: $1200.00
+
+REQUIREMENTS:
+- Identify the highest expense category.
+- Display the category name.
+- Display the corresponding expense amount.
+- Handle tied expense amounts correctly.
+
+If multiple categories share the highest amount,
+displaying any one of those categories is acceptable.
+
+============================================================
+PART 5: FINAL FINANCIAL REPORT
+============================================================
+
+After collecting and processing the information,
+display a formatted financial report.
+
+Your report must contain:
+
+1. User's name
+2. Monthly income
+3. Housing expenses
+4. Transportation expenses
+5. Food expenses
+6. Miscellaneous expenses
+7. Total monthly expenses
+8. Remaining monthly income
+9. Percentage of income spent
+10. Financial status
+11. Highest expense category
+12. Highest expense amount
+
+FORMATTING REQUIREMENTS:
+- All monetary values must display two decimal places.
+- The report should be organized and readable.
+- The financial status must be clearly displayed.
+
+============================================================
+TECHNICAL REQUIREMENTS
+============================================================
+
+Your program must demonstrate the following concepts:
+
+1. Variables and mutability
+2. Appropriate data types
+3. User input and parsing
+4. Arithmetic operations
+5. Comparison and logical operators
+6. Conditional statements
+7. Functions with parameters
+8. Functions with return values
+9. At least one explicit return
+10. At least one implicit return
+11. Calling one function from another
+12. At least six helper functions
+13. Clear organization and meaningful naming
+
+ADDITIONAL REQUIREMENTS:
+- Tuples may be used if they help organize the program.
+- The program must compile without errors or warnings.
+- You are responsible for choosing the program's
+  overall structure.
+
+============================================================
+INDEPENDENT RESEARCH POLICY
+============================================================
+
+Small amounts of independent research are encouraged
+when they solve a genuine programming problem.
+
+You may explore concepts slightly beyond the lessons
+you have completed if they are relevant to the project.
+
+However, this project does NOT require:
+- Structs
+- Traits
+- Generics
+- Advanced ownership or borrowing
+- Collections
+- External crates
+
+The project should remain focused on the concepts
+covered in Lessons 1-9.
+
+Advanced concepts are not automatically better solutions.
+
+============================================================
+EVALUATION CRITERIA
+============================================================
+
+User Input and Parsing:                 15 Points
+Expense Calculations:                  20 Points
+Financial Status Logic:                15 Points
+Highest Expense Identification:        15 Points
+Function Parameters and Returns:       15 Points
+Code Organization and Readability:     10 Points
+Final Report Formatting:               10 Points
+
+TOTAL POSSIBLE SCORE:                  100 Points
+
+============================================================
+DEVELOPMENT REMINDERS
+============================================================
+
+- You decide how to organize your functions.
+- You may research small, relevant concepts independently.
+- Advanced concepts are not automatically better solutions.
+- Temporary debugging output is acceptable.
+- You do not need to complete the project in one sitting.
+- Partial progress submissions will not be graded unless
+  you explicitly request an evaluation.
+- Your final submission will be graded against the
+  requirements listed above.
+
+============================================================
+PROJECT OBJECTIVE
+============================================================
+
+Build a complete Personal Budget Analyzer using the Rust
+concepts you have learned so far.
+
+You must independently determine:
+- How information moves between functions.
+- How calculations are organized.
+- How returned values are used.
+- How the final financial report is generated.
+
+The program should demonstrate your understanding of
+Lessons 1-9 while encouraging independent problem-solving.
+
+============================================================
+END OF MILESTONE PROJECT 7 REQUIREMENTS
+============================================================
