@@ -5,28 +5,40 @@ fn main() {
 
     println!();
 
-    let (first_test_score, second_test_score, third_test_score, student_name): (i32, i32, i32, String) = student_information_input_conversion();
-
-    let total_score: i32 = total_score_calculation(first_test_score, second_test_score,third_test_score);
-
-    println!("{}'s total score is: {}", student_name, total_score);
-
-    let average_score: f64 = average_score_calculation(first_test_score, second_test_score, third_test_score);
-
-    println!("{}'s average score is: {:.2}", student_name, average_score);
-
-    let passing_status: bool = passing(average_score);
-    if passing_status == true {
-        println!("{} is PASSING", student_name);
-    } else {
-        println!("{} is FAILING", student_name)
-    }
+    gather_display_information();
 }
 
 fn title() {
     println!("===========================");
     println!("RUST STUDENT GRADE ANALYZER");
     println!("===========================")
+}
+
+fn gather_display_information() -> () {
+    let (first_test_score, second_test_score, third_test_score, student_name): (i32, i32, i32, String) = student_information_input_conversion();
+
+    let total_score: i32 = total_score_calculation(first_test_score, second_test_score,third_test_score);
+    let average_score: f64 = average_score_calculation(first_test_score, second_test_score, third_test_score);
+
+    let highest_score: i32 = highest_score(first_test_score, second_test_score, third_test_score);
+
+    let passing_status: bool = passing(average_score);
+
+    println!("Student: {}\n", student_name);
+
+    println!("Test Score 1: {}", first_test_score);
+    println!("Test Score 2: {}", second_test_score);
+    println!("Test Score 3: {}\n", third_test_score);
+
+    println!("Combined Total: {}", total_score);
+    println!("Average Score: {:.2}", average_score);
+    println!("Highest Score: {}\n", highest_score);
+
+    if passing_status == true {
+        println!("Status: PASSING");
+    } else {
+        println!("Status: FAILING")
+    }
 }
 
 fn student_information_input_conversion() ->(i32, i32, i32, String) {
@@ -54,7 +66,7 @@ fn student_information_input_conversion() ->(i32, i32, i32, String) {
     let second_test_score: i32 = second_test_score.trim().parse().unwrap();
     let third_test_score: i32 = third_test_score.trim().parse().unwrap();
 
-    (first_test_score, second_test_score, third_test_score, student_name)
+    return (first_test_score, second_test_score, third_test_score, student_name);
 }
 
 fn total_score_calculation(test_score1: i32, test_score2: i32, test_score3: i32) -> i32 {
@@ -78,5 +90,15 @@ fn passing(avg_score: f64) -> bool {
         true
     } else {
         false
+    }
+}
+
+fn highest_score(test_score1: i32, test_score2: i32, test_score3: i32) -> i32 {
+    if test_score1 >= test_score2 && test_score1 >= test_score3 {
+        test_score1
+    } else if test_score2 >= test_score1 && test_score2 >= test_score3 {
+        test_score2
+    } else {
+        test_score3
     }
 }
